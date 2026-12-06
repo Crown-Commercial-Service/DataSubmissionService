@@ -17,7 +17,7 @@ gem 'uglifier', '>= 1.3.0'
 gem 'mini_racer'
 
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
-gem 'jbuilder', '~> 2.14', '>= 2.14.0'
+gem 'jbuilder', '~> 2.15', '>= 2.15.0'
 
 gem 'jwt', '~> 3.2'
 
