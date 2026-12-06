@@ -52,7 +52,7 @@ gem 'httparty', '>= 0.24.0'
 gem 'jsonapi-consumer', git: 'https://github.com/jsmestad/jsonapi-consumer.git', ref: '7d9721e'
 
 # Pagination
-gem 'kaminari', '>= 1.2.2'
+gem 'kaminari', '~> 1.3'
 
 # Cookie handling
 gem 'js_cookie_rails', '~> 2.2', '>= 2.2.0'
