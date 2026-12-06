@@ -19,7 +19,7 @@ gem 'mini_racer'
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
 gem 'jbuilder', '~> 2.15', '>= 2.15.0'
 
-gem 'jwt', '~> 2.10'
+gem 'jwt', '~> 3.2'
 
 gem 'csv', '~> 3.3', '>= 3.3.4'
 
@@ -44,7 +44,7 @@ gem 'bootsnap', '>= 1.1.0', require: false
 
 # Authentication
 gem 'omniauth', '>= 2.1.4'
-gem 'omniauth-auth0', '~> 3.2'
+gem 'omniauth-auth0', '~> 3.1'
 gem 'omniauth-rails_csrf_protection', '>= 2.0.0'
 
 # API requests
