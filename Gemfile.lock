@@ -93,7 +93,7 @@ GEM
     ast (2.4.3)
     auth-sanitizer (0.2.3)
       version_gem (~> 1.1, >= 1.1.14)
-    auth0 (5.20.0)
+    auth0 (6.7.0)
       addressable (~> 2.8)
       jwt (>= 2.7, < 4.0)
       rest-client (~> 2.1)
@@ -535,7 +535,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  auth0 (~> 5.20)
+  auth0 (~> 6.5)
   aws-sdk-s3 (>= 1.208.0)
   bootsnap (>= 1.1.0)
   brakeman

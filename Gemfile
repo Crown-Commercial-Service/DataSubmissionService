@@ -71,7 +71,7 @@ gem 'sprockets-rails', '~> 3.5', '>= 3.5.1'
 gem 'rack-maintenance', '~> 3.0'
 
 # Auth0 client for user setup scripts
-gem 'auth0', '~> 5.20', require: false
+gem 'auth0', '~> 6.5', require: false
 
 # Locking above vulnerable version https://nvd.nist.gov/vuln/detail/CVE-2019-5477
 gem 'nokogiri', '>= 1.19.1'
