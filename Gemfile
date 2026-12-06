@@ -63,7 +63,7 @@ gem 'jquery-rails', '>= 4.6.1'
 gem 'rollbar'
 
 # Logging
-gem 'lograge', '>= 0.13.0'
+gem 'lograge', '>= 0.15.0'
 
 gem 'sprockets-rails', '~> 3.5', '>= 3.5.1'
 
