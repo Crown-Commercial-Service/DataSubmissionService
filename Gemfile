@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby '3.4.13'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '~> 8.1', '>= 8.1.2.1'
+gem 'rails', '~> 8.1.4'
 # Use postgresql as the database for Active Record
 gem 'pg', '>= 0.18', '< 2.0'
 # Use Puma as the app server
@@ -17,7 +17,7 @@ gem 'uglifier', '>= 1.3.0'
 gem 'mini_racer'
 
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
-gem 'jbuilder', '~> 2.14', '>= 2.14.0'
+gem 'jbuilder', '~> 2.15', '>= 2.15.0'
 
 gem 'jwt', '~> 3.2'
 
@@ -52,7 +52,7 @@ gem 'httparty', '>= 0.24.0'
 gem 'jsonapi-consumer', git: 'https://github.com/jsmestad/jsonapi-consumer.git', ref: '7d9721e'
 
 # Pagination
-gem 'kaminari', '>= 1.2.2'
+gem 'kaminari', '~> 1.3'
 
 # Cookie handling
 gem 'js_cookie_rails', '~> 2.2', '>= 2.2.0'
@@ -63,7 +63,7 @@ gem 'jquery-rails', '>= 4.6.1'
 gem 'rollbar'
 
 # Logging
-gem 'lograge', '>= 0.13.0'
+gem 'lograge', '>= 0.15.0'
 
 gem 'sprockets-rails', '~> 3.5', '>= 3.5.1'
 
@@ -71,7 +71,7 @@ gem 'sprockets-rails', '~> 3.5', '>= 3.5.1'
 gem 'rack-maintenance', '~> 3.0'
 
 # Auth0 client for user setup scripts
-gem 'auth0', '~> 5.20', require: false
+gem 'auth0', '~> 6.5', require: false
 
 # Locking above vulnerable version https://nvd.nist.gov/vuln/detail/CVE-2019-5477
 gem 'nokogiri', '>= 1.19.1'
@@ -105,7 +105,7 @@ group :test do
   gem 'database_cleaner', '>= 2.1.0'
   # gem 'launchy', '~> 2.4', '>= 2.4.3'
   gem 'poltergeist', '>= 1.18.1'
-  gem 'webmock', '~> 3.17.0'
+  gem 'webmock', '>= 3.42'
   gem 'simplecov', '~> 0.22.0', require: false
   gem 'orderly', '>= 0.1.1'
 end
