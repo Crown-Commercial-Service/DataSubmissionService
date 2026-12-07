@@ -20,6 +20,7 @@
   * Upgrade websocket-extensions 0.1.5 to 0.3.0
   * Upgrade msgpack 1.8.2 to 1.8.7
   * Upgrade websocket-driver 0.8.2 to 0.9.2
+- NRMI-493: Login fix
 
 ## [release-123] - 2026-11-23
 
