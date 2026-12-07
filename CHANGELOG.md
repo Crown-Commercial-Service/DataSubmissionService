@@ -1,5 +1,26 @@
 # Change Log
 
+## [release-124] - 2026-12-07
+
+- NRMI-479: Security updates
+  * Upgrade auth0@5.20.0 to auth0@6.7.0
+  * Upgrade bootsnap@1.26.1 to bootsnap@1.26.2
+  * Upgrade haml-rails@3.0.0 to haml-rails@3.1.0
+  * Upgrade jbuilder@2.14.1 to jbuilder@2.15.1
+  * Upgrade kaminari@1.2.2 to kaminari@1.3.3
+  * Upgrade lograge@0.14.0 to lograge@0.16.0
+  * Upgrade nokogiri@1.19.4 to nokogiri@1.19.7
+  * Upgrade omniauth@2.1.4 to omniauth@2.4.2
+  * Upgrade rack@3.2.7 to rack@3.2.9
+  * Upgrade rails@8.1.3.1 to rails@8.1.4.1
+  * Upgrade rspec-rails@8.0.4 to rspec-rails@8.1.0
+  * Upgrade rubocop-rails@2.34.3 to rubocop-rails@2.38.0
+  * Upgrade webmock@3.17.1 to webmock@4.4.0
+  * Upgrade crass 1.0.7 to 1.0.9
+  * Upgrade websocket-extensions 0.1.5 to 0.3.0
+  * Upgrade msgpack 1.8.2 to 1.8.7
+  * Upgrade websocket-driver 0.8.2 to 0.9.2
+
 ## [release-123] - 2026-11-23
 
 - [Snyk] Security upgrade ruby from 3.4.9-alpine to 3.4.13-alpine 
@@ -742,6 +763,7 @@
 
 Initial release
 
+[release-124]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-123...release-124
 [release-123]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-122...release-123
 [release-122]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-121...release-122
 [release-121]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-120...release-121
