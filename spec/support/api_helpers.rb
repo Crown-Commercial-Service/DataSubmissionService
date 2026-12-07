@@ -1,4 +1,4 @@
-# rubocop:disable Metrics/ModuleLength just mocks; don't care
+# rubocop:disable Metrics/ModuleLength -- just mocks; don't care
 module ApiHelpers
   def api_url(path)
     "#{ENV['API_ROOT']}v1/#{path}"
