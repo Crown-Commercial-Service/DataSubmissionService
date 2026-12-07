@@ -36,10 +36,10 @@ class TasksController < ApplicationController
              .all
 
     @pagination_info = @tasks.meta[:pagination]
-    # rubocop:disable Metrics/LineLength
+    # rubocop:disable Layout/LineLength
     @paginated_tasks = Kaminari.paginate_array(@tasks,
                                                total_count: @pagination_info[:total]).page(@pagination_info[:current_page]).per(@pagination_info[:per_page])
-    # rubocop:enable Metrics/LineLength
+    # rubocop:enable Layout/LineLength
 
     respond_to do |format|
       format.html
