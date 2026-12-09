@@ -2,7 +2,7 @@ OmniAuth.config.logger = Rails.logger
 
 OmniAuth.config.allowed_hosts =
   if Rails.env.production?
-    [/\A[a-z0-9-]+\.reportmi\.gca\.gov\.uk\z/i]
+    [/\A([a-z0-9-]+\.)*reportmi\.gca\.gov\.uk\z/i]
   else
     ['localhost', '127.0.0.1']
   end
