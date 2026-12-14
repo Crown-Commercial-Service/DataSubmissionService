@@ -1,5 +1,9 @@
 # Change Log
 
+## [release-125] - 2026-12-14
+
+- NRMI-493: fix login - omniauth regex
+
 ## [release-124] - 2026-12-07
 
 - NRMI-479: Security updates
@@ -763,6 +767,7 @@
 
 Initial release
 
+[release-125]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-124...release-125
 [release-124]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-123...release-124
 [release-123]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-122...release-123
 [release-122]: https://github.com/Crown-Commercial-Service/DataSubmissionService/compare/release-121...release-122
