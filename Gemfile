@@ -49,7 +49,7 @@ gem 'omniauth-rails_csrf_protection', '>= 2.0.0'
 
 # API requests
 gem 'httparty', '>= 0.24.0'
-gem 'jsonapi-consumer', git: 'https://github.com/jsmestad/jsonapi-consumer.git', ref: '7d9721e'
+gem 'jsonapi-consumer', path: 'vendor/gems/jsonapi-consumer'
 
 # Pagination
 gem 'kaminari', '~> 1.3'
