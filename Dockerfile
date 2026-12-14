@@ -32,6 +32,7 @@ ENV RAILS_ENV=${RAILS_ENV:-production}
 ENV RACK_ENV=${RAILS_ENV:-production}
 
 COPY Gemfile Gemfile.lock $INSTALL_PATH/
+COPY vendor/gems $INSTALL_PATH/vendor/gems
 COPY package.json yarn.lock $INSTALL_PATH/
 COPY Rakefile $INSTALL_PATH/
 

@@ -1,12 +1,10 @@
-GIT
-  remote: https://github.com/jsmestad/jsonapi-consumer.git
-  revision: 7d9721ea7feb888ea1e43edb9f1c0c38334762ed
-  ref: 7d9721e
+PATH
+  remote: vendor/gems/jsonapi-consumer
   specs:
     jsonapi-consumer (2.0.0.pre)
       activemodel (>= 3.2)
       activesupport (>= 3.2)
-      addressable (~> 2.8.0)
+      addressable (~> 2.8)
       faraday (>= 0.9)
       faraday_middleware
       request_store (>= 1.4)
@@ -88,8 +86,8 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.8.7)
-      public_suffix (>= 2.0.2, < 7.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     auth-sanitizer (0.2.3)
       version_gem (~> 1.1, >= 1.1.14)
